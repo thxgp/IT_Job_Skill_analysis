@@ -1,0 +1,17 @@
+# Large raw datasets (exceeds GitHub 100 MB limit; keep locally or download via HuggingFace)
+data/raw/naukri/
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db

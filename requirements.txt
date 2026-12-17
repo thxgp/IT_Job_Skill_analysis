@@ -1,0 +1,22 @@
+# Core Data & Numerical Computing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Text Processing & NLP
+nltk>=3.8.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Jupyter Notebook Environment
+jupyter>=1.0.0
+nbformat>=5.9.0
+nbconvert>=7.0.0
+
+# Phase 4 Dashboard (Optional for final UI)
+streamlit>=1.28.0
